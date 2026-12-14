@@ -48,8 +48,6 @@ Acredito que a tecnologia deve resolver problemas reais e criar oportunidades.
 Minha iniciativa de desenvolvimento de soluções digitais, criação de sites, plataformas web e automações.
 ### ✂️ [Agenda Nexvry](https://www.agendanexvry.com.br/)
 Plataforma de agendamento online desenvolvida para barbearias, com foco na gestão de horários e organização dos atendimentos.
-### 💪 [Aura Fit](https://aura-fit-plt.lovable.app/)
-Projeto de plataforma voltada ao universo fitness, com foco no acompanhamento de alunos e organização de informações de treinamento.
 
 ---
 
